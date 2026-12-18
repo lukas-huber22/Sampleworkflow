@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_topn_category_count",
+  "source_file": "TopNCategoryCount.sas",
+  "source_blob_sha": "b6a2dada1cea7fc8fd775a4984cf2d2c0c824c7e",
+  "source_commit": "2c33d14538847972a6bea6611a6e56c2fead05d1",
+  "notes": "Top-N count of models per make within each origin; script is byte-identical to the source, autoexec caps rows at 100"
+}

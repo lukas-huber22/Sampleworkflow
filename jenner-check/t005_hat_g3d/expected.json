@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-18T16:34:32.385591Z",
+  "_captured_run_id": "r_128048b0df0f4022841aa0d8eff3d7ba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE G3D used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

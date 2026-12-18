@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-18T16:34:21.343526Z",
+  "_captured_run_id": "r_adda1d9a38da40c19f10784e7daa5ed9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 100 observations read from the data set SASHELP.CARS.",
+    "NOTE: PROCEDURE MEANS used (Total process time):",
+    "NOTE: PROCEDURE SQL used (Total process time):",
+    "NOTE: There were 100 observations read from the data set WORK.SUMMARY."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

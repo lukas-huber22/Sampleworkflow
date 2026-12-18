@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cars_pricing_report",
+  "source_file": "carspricingreport.sas",
+  "source_blob_sha": "dab0446872adcbcb520eebd58b3dea534da66a70",
+  "source_commit": "2c33d14538847972a6bea6611a6e56c2fead05d1",
+  "notes": "PROC PRINT of make, model, MSRP, invoice; script is byte-identical to the source, autoexec caps rows at 100"
+}

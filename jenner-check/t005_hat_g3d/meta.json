@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hat_g3d",
+  "source_file": "hat.sas",
+  "source_blob_sha": "ef2ec44c994f7b1f7c04ed918385c2cb9be2bf93",
+  "source_commit": "2c33d14538847972a6bea6611a6e56c2fead05d1",
+  "notes": "DATA step surface plus PROC G3D; script is byte-identical to the source, autoexec caps rows at 100"
+}

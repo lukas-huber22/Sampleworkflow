@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_topn_straight",
+  "source_file": "TopNStraight.sas",
+  "source_blob_sha": "9b43c8f79446d54c8f5c63a8b3d4e0aaa71e585a",
+  "source_commit": "2c33d14538847972a6bea6611a6e56c2fead05d1",
+  "notes": "Top-N report by invoice price over SASHELP.CARS; script is byte-identical to the source, autoexec caps rows at 100"
+}

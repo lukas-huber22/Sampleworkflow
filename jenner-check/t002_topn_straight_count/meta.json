@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_topn_straight_count",
+  "source_file": "TopNStraightCount.sas",
+  "source_blob_sha": "23c8827ae107519aeae42729f1f6bccc9984b135",
+  "source_commit": "2c33d14538847972a6bea6611a6e56c2fead05d1",
+  "notes": "Top-N count of models per make; script is byte-identical to the source, autoexec caps rows at 100"
+}
